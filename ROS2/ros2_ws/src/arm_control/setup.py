@@ -27,6 +27,7 @@ setup(
         'console_scripts': [
             'joint_command_publisher = arm_control.joint_command_node:main',
             'servo_controller = arm_control.servo_controller_node:main',
+            'motion_controller = arm_control.motion_controller_node:main',
         ],
     },
 )

@@ -14,7 +14,7 @@ class ServoController(Node):
         # Physical servo angle when each ROS joint is at 0 degrees
         self.home_angles = {
             'base_joint': 135,
-            'shoulder_joint': 90,
+            'shoulder_joint': 135,
             'elbow_joint': 135,
             'wrist_rotate_joint': 90,
             'wrist_pitch_joint': 90,
@@ -34,11 +34,11 @@ class ServoController(Node):
         # Servo Limits
         self.servo_limits = {
             'base_joint': (0, 270),
-            'shoulder_joint': (0, 180),
+            'shoulder_joint': (45, 225),
             'elbow_joint': (30, 240),
             'wrist_rotate_joint': (0, 180),
             'wrist_pitch_joint': (0, 180),
-            'gripper_joint': (0, 90)
+            'gripper_joint': (0, 180)
         }
         self.serial_port = serial.Serial('/dev/ttyACM0', 115200, timeout=1)  # Update this to your Arduino's serial port
 
